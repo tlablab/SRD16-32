@@ -1,0 +1,80 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
+    <FileList>
+        <File path="src/SRD-G1/gpu_mmio.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/gpu_top.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/oled_i2c/oled_i2c.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/raster_core/command_decoder/command_decoder.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/raster_core/frag_mux/frag_mux.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/raster_core/framebuffer/framebuffer.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/raster_core/gpu_pkg.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/raster_core/line_raster/line_raster.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/raster_core/raster_core.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/raster_core/triangle_raster/triangle_raster.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/raster_core/triangle_setup/triangle_setup.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD-G1/srd16_gpu_top.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/clk_rst_unit/clk_rst_unit.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/clk_rst_unit/gowin_rpll/gowin_rpll.v" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/clk_rst_unit/pll.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/clk_rst_unit/reset_sync.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/io_subsystem/gpio.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/io_subsystem/gpio_port.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/io_subsystem/intc.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/io_subsystem/io_subsystem.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/io_subsystem/mmio_bus.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/io_subsystem/timer.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/io_subsystem/uart.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/memory_subsystem/addr_decoder.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/memory_subsystem/bus_mux.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/memory_subsystem/dmem/dmem.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/memory_subsystem/imem/imem.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/memory_subsystem/memory_subsystem.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/adder_subtractor.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/alu.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/barrel_shifter.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/comparator.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/gowin_alu54/gowin_alu54.v" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/logic_unit.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/muldiv_ctrl/divider.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/muldiv_ctrl/muldiv_ctrl.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/muldiv_ctrl/multiplier.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/alu/result_mux.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/branch_unit/branch_unit.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/branch_unit/cond_eval.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/branch_unit/redirect_ctrl.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/control_unit/forwarding_unit.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/control_unit/hazard_unit.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/control_unit/imm_gen.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/control_unit/instr_decoder.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/fetch_unit/branch_target_adder.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/fetch_unit/fetch_unit.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/fetch_unit/pc_next_mux.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/fetch_unit/program_counter.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/load_store_unit/agu.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/load_store_unit/align_check.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/load_store_unit/load_store_unit.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/load_store_unit/mem_port.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/pipeline_regs/ex_mem_reg.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/pipeline_regs/id_ex_reg.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/pipeline_regs/if_id_reg.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/pipeline_regs/mem_wb_reg.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/register_file/regfile_array.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/register_file/register_file.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/register_file/wb_mux/wb_mux.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/register_file/zero_guard.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/srd16_core.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_core/srd16_pkg.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_top.sv" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32/srd16_top_debug.sv" type="file.verilog" enable="1"/>
+        <File path="src/srd16_prog.svh" type="file.verilog" enable="1"/>
+        <File path="src/SRD16-32.cst" type="file.cst" enable="1"/>
+        <File path="src/SRD16-32.sdc" type="file.sdc" enable="1"/>
+        <File path="src/SRD16-32/alu_ops.hex" type="file.other" enable="1"/>
+        <File path="src/SRD16-32/fibonacci.hex" type="file.other" enable="1"/>
+        <File path="src/SRD16-32/gpu_demo.hex" type="file.other" enable="1"/>
+    </FileList>
+</Project>

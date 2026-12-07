@@ -1,0 +1,21 @@
+-series GW1NR
+-device GW1NR-9
+-device_version C
+-package QFN88P
+-part_number GW1NR-LV9QN88PC6/I5
+
+
+-mod_name Gowin_ALU54
+-file_name gowin_alu54
+-path C:/Users/sam/Desktop/SRD16-32/src/SRD16-32/srd16_core/alu/gowin_alu54/
+-type ALU
+-file_type vlg
+-alu_mode 0
+-width_a 32
+-data_type_a signed
+-ina_reg bypass
+-width_b 32
+-data_type_b signed
+-inb_reg bypass
+-reset_mode async
+-out_reg bypass
