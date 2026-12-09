@@ -52,6 +52,6 @@ Each core will have 4KiB of IMEM, it will hold a context table, scheduler and sc
 
 # Demos and testing
 
-I'd like to give special thanks to my paid intern Claude for producing demo programs for me (I genuinely cannot be bothered to write those in assembly). Some tests programs were written by me to begin with but beyond a certain point I let Claude/Chatgpt enjoy itself and write those. 
+I'd like to give special thanks to my paid intern Claude for producing demo programs for me (I genuinely cannot be bothered to write those). Some tests programs were written by me to begin with but beyond a certain point I let Claude/Chatgpt enjoy itself and write those. 
 Simulations and testing: some random tests and the test directory should show all of the tests that I've done to make sure functionality is correct.
 I'm not listing all tests done as that would take too long, maybe when I make a better README later on.
