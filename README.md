@@ -5,6 +5,7 @@ I'll write a proper README later.
 As of now:
 ISA: SRD32IM, a reduced RV32IM ISA, document will be added later.
 ABI: I'll add a document for this later.
+File structure is a total mess, my apologies. Top module: [src/SRD-G1/srd16_gpu_top.sv]
 
 # Overall architecture: 
 ## CPU: SRD16-32
